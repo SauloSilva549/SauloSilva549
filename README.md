@@ -74,23 +74,6 @@ Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocí
 
 ---
 
-## ▶️ Como usar este repositório
-
-```bash
-# 1. Clone o repositório
-git clone https://github.com/SauloSilva549/Atividades-ERINALGOGOMES.git
-
-# 2. Acesse a pasta
-cd Atividades-ERINALGOGOMES
-
-# 3. Abra no seu editor favorito
-code .
-```
-
-Depois é só navegar pelas pastas e executar os arquivos de cada atividade.
-
----
-
 ## 📬 Contato
 
 **Paulo Sérgio**  
