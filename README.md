@@ -1,16 +1,34 @@
 <div align="center">
 
+```
+ _______  _______           _        _______          
+(  ____ )(  ___  )|\     /|( \      (  ___  )         
+| (    )|| (   ) || )   ( || (      | (   ) |         
+| (____)|| (___) || |   | || |      | |   | |         
+|  _____)|  ___  || |   | || |      | |   | |         
+| (      | (   ) || |   | || |      | |   | |         
+| )      | )   ( || (___) || (____/\| (___) |         
+|/       |/     \|(_______)(_______/(_______)         
+                                                      
+ _______  _______  _______  _______ _________ _______ 
+(  ____ \(  ____ \(  ____ )(  ____ \\__   __/(  ___  )
+| (    \/| (    \/| (    )|| (    \/   ) (   | (   ) |
+| (_____ | (__    | (____)|| |         | |   | |   | |
+(_____  )|  __)   |     __)| | ____    | |   | |   | |
+      ) || (      | (\ (   | | \_  )   | |   | |   | |
+/\____) || (____/\| ) \ \__| (___) |___) (___| (___) |
+\_______)(_______/|/   \__/(_______)\_______/(_______)
+```
+
 # 🧠 Lógica de Programação
 
 ### Atividades, exercícios e desafios do curso de **Desenvolvimento de Sistemas**
 
-![Status](https://shields.io)
+![Status](https://img.shields.io/badge/Status-Em%20andamento-brightgreen)
 ![Curso](https://img.shields.io/badge/Curso-Desenvolvimento%20de%20Sistemas-blue)
 ![Foco](https://img.shields.io/badge/Foco-L%C3%B3gica%20de%20Programa%C3%A7%C3%A3o-orange)
 
 </div>
-
----
 
 ## 👋 Olá, eu sou o Paulo Sérgio!
 
@@ -28,8 +46,7 @@ Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocí
 
 - Praticar e fixar os conceitos de lógica de programação
 - Manter minhas atividades organizadas em um só lugar
-- Acompanhar minha evolução como futuro desenvolvedor
-- Compartilhar conhecimento com outras pessoas que estão aprendendo
+- Estudar em uma faculdade de Letras.
 
 ---
 
@@ -49,11 +66,11 @@ Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocí
 
 ## 🛠️ Tecnologias e ferramentas
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Portugol](https://img.shields.io/badge/Portugol-4B8BBE?style=for-the-badge)
 ![Visual Studio Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-> Python and Portugol
 
 ---
 
@@ -61,10 +78,10 @@ Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocí
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com
+git clone https://github.com/SauloSilva549/Atividades-ERINALGOGOMES.git
 
 # 2. Acesse a pasta
-cd NOME-DO-REPOSITORIO
+cd Atividades-ERINALGOGOMES
 
 # 3. Abra no seu editor favorito
 code .
