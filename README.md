@@ -4,7 +4,7 @@
 
 ### Atividades, exercícios e desafios do curso de **Desenvolvimento de Sistemas**
 
-![Status](https://img.shields.io/badge/Status-em%20Aprendendo-brightgreen)
+![Status](https://shields.io)
 ![Curso](https://img.shields.io/badge/Curso-Desenvolvimento%20de%20Sistemas-blue)
 ![Foco](https://img.shields.io/badge/Foco-L%C3%B3gica%20de%20Programa%C3%A7%C3%A3o-orange)
 
@@ -17,6 +17,10 @@
 Sou estudante de **Desenvolvimento de Sistemas** e criei este repositório para organizar e compartilhar as atividades de **Lógica de Programação** que estou resolvendo ao longo do curso.
 
 Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocínio lógico, do básico ao mais avançado. 🚀
+
+<p align="center">
+  <img src="travis-scott-thatboiicheck.gif" width="400" alt="Travis Scott">
+</p>
 
 ---
 
@@ -43,13 +47,6 @@ Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocí
 
 ---
 
-
-
-
-
-
----
-
 ## 🛠️ Tecnologias e ferramentas
 
 ![Visual Studio Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
@@ -64,7 +61,7 @@ Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocí
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+git clone https://github.com
 
 # 2. Acesse a pasta
 cd NOME-DO-REPOSITORIO
@@ -79,13 +76,8 @@ Depois é só navegar pelas pastas e executar os arquivos de cada atividade.
 
 ## 📬 Contato
 
-**Paulo Sérgio**
+**Paulo Sérgio**  
 Estudante de Desenvolvimento de Sistemas
 
 [![GitHub](https://img.shields.io/badge/GitHub-SauloSilva549-181717?style=flat&logo=github)](https://github.com/SauloSilva549)
 [![E-mail](https://img.shields.io/badge/E--mail-contato-D14836?style=flat&logo=gmail&logoColor=white)](mailto:paulosergiofe77@gmail.com)
-
----
-
-<div align="center">
-</div>
