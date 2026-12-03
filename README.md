@@ -36,9 +36,6 @@ Sou estudante de **Desenvolvimento de Sistemas** e criei este repositório para 
 
 Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocínio lógico, do básico ao mais avançado. 
 
-<p align="center">
-  <img src="travis-scott-thatboiicheck.gif" width="400" alt="Travis Scott">
-</p>
 
 ---
 
