@@ -20,7 +20,7 @@
 \_______)(_______/|/   \__/(_______)\_______/(_______)
 ```
 
-# 🧠 Lógica de Programação
+# Lógica de Programação
 
 ### Atividades, exercícios e desafios do curso de **Desenvolvimento de Sistemas**
 
@@ -30,11 +30,11 @@
 
 </div>
 
-## 👋 Olá, eu sou o Paulo Sérgio!
+## Olá, eu sou o Paulo Sérgio!
 
 Sou estudante de **Desenvolvimento de Sistemas** e criei este repositório para organizar e compartilhar as atividades de **Lógica de Programação** que estou resolvendo ao longo do curso.
 
-Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocínio lógico, do básico ao mais avançado. 🚀
+Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocínio lógico, do básico ao mais avançado. 
 
 <p align="center">
   <img src="travis-scott-thatboiicheck.gif" width="400" alt="Travis Scott">
@@ -42,7 +42,7 @@ Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocí
 
 ---
 
-## 🎯 Objetivo
+##  Objetivo
 
 - Praticar e fixar os conceitos de lógica de programação
 - Manter minhas atividades organizadas em um só lugar
@@ -50,17 +50,17 @@ Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocí
 
 ---
 
-## 📚 Conteúdos abordados
+##  Conteúdos abordados
 
 | Tema | Descrição |
 |------|-----------|
-| 📝 **Algoritmos** | Sequência lógica de passos para resolver problemas |
-| 🔤 **Variáveis e tipos de dados** | Armazenamento e manipulação de informações |
-| ➕ **Operadores** | Aritméticos, relacionais e lógicos |
-| 🔀 **Estruturas condicionais** | `if`, `else`, `match` |
-| 🔁 **Estruturas de repetição** | `for`, `while`, `for in` |
-| 📦 **Vetores e matrizes** | Trabalhando com conjuntos de dados |
-| 🧩 **Funções e procedimentos** | Organização e reutilização de código |
+| **Algoritmos** | Sequência lógica de passos para resolver problemas |
+| **Variáveis e tipos de dados** | Armazenamento e manipulação de informações |
+| **Operadores** | Aritméticos, relacionais e lógicos |
+| **Estruturas condicionais** | `if`, `else`, `match` |
+| **Estruturas de repetição** | `for`, `while`, `for in` |
+| **Vetores e matrizes** | Trabalhando com conjuntos de dados |
+| **Funções e procedimentos** | Organização e reutilização de código |
 
 ---
 
